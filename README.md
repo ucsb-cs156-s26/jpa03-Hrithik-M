@@ -1,6 +1,6 @@
 # jpa03-hrithik-m
 
-Running at: <https://jpa03-hrithik-m.dokku-03.cs.ucsb.edu/>
+Running at: https://jpa03-hrithik-m.dokku-03.cs.ucsb.edu/
 
 # Configuring GitHub Pages for the documentation
 
